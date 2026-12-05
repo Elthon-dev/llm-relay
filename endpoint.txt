@@ -1,1 +1,1 @@
-https://detective-nerve-plastic-unlimited.trycloudflare.com/v1/chat/completions
+https://asset-lou-platforms-oscar.trycloudflare.com/v1/chat/completions
