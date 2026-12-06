@@ -1,1 +1,1 @@
-https://asset-lou-platforms-oscar.trycloudflare.com/v1/chat/completions
+https://likewise-scope-overall-mozilla.trycloudflare.com/v1/chat/completions
