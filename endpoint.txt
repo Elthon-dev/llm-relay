@@ -1,1 +1,1 @@
-https://likewise-scope-overall-mozilla.trycloudflare.com/v1/chat/completions
+https://neutral-bread-possibility-scan.trycloudflare.com/v1/chat/completions
