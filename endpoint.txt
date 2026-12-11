@@ -1,1 +1,1 @@
-https://trans-eight-illustrations-bernard.trycloudflare.com/v1/chat/completions
+https://tell-wilderness-london-maps.trycloudflare.com/v1/chat/completions
