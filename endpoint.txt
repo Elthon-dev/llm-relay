@@ -1,1 +1,1 @@
-https://tell-wilderness-london-maps.trycloudflare.com/v1/chat/completions
+https://tags-pilot-pan-emerald.trycloudflare.com/v1/chat/completions
