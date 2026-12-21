@@ -1,1 +1,1 @@
-https://config-donations-pete-investigations.trycloudflare.com/v1/chat/completions
+https://info-circuit-florists-horizon.trycloudflare.com/v1/chat/completions
