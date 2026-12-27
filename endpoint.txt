@@ -1,1 +1,1 @@
-https://developments-belt-cabin-published.trycloudflare.com/v1/chat/completions
+https://kurt-generated-downloaded-bedford.trycloudflare.com/v1/chat/completions
